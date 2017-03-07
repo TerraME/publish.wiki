@@ -33,3 +33,5 @@ Application{
     }
 }
 ```
+
+After running the script, you can upload the created webpage to Github in order to make it available in the Internet.
