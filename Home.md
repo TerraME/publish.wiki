@@ -7,11 +7,10 @@ This document describes the visual tests for publish package. It uses some appli
 | Test procedure | Expected results |
 | --------|---------|
 |Open application | An initial pop-up with the description of the application will be shown.|
-|Press Ok| Arapiuns application will be shown with two Layers.|
-|Click in Villages| Legend with two symbols will be shown.|
+|Press Ok| Arapiuns application will be shown with two Layers: Trajectory and Villages. The Trajectory will be selected and a moving arrow is shown in the screen along the Trajectory's line. Villages are shown as houses or trees.|
+|Click in Villages| Legend with two symbols will be shown for the villages.|
 |Click in Download| Data will be downloaded in a zip format.|
-|Open the zip file into a GIS| The same data of the application will be shown.|
-
+|Open the zip file into a GIS| The same data of the application will be displayed.|
 
 ## Brazil Application
 
@@ -32,8 +31,8 @@ This document describes the visual tests for publish package. It uses some appli
 | Test procedure | Expected results |
 | --------|---------|
 |Open application| An initial pop-up with the description of the application will be shown.|
-|Press Ok | Brazil application will be shown with three boxes in the left side. From top to bottom, the first one has two Layers, states and biomes. Biomes will be selected, with a blue box around it. There is one checkbox for each Layer, and there is no intersection between the checkbox and the layer name or the box around the selected layer. The description of biomes is shown in the second box. A legend with each of the six biomes is shown in a third box. In the map, the biomes will be shown with the same colors as defined in the legend. The states are also shown.
-|Click in More| A pop-up will be shown with additional description of the Layer.|
+|Press Ok | Caragua application will be shown. There are five Layers, grouped into three items: Border, Occupational Classes, and Social Classes. Three Layers are selected: Regions, Occupational Classes 2010, and Social Classes 2025.
+|Click in the checkbox of Regions| The Regions will be displayed and the checkbox of Limit will be unchecked.|
 
 ## Vegetation Application
 
@@ -53,7 +52,7 @@ This document describes the visual tests for publish package. It uses some appli
 |Unselect the WMS checkbox|Only Google Maps data will be shown.|
 |Select the checkbox again|Brazilian cities will be shown again.|
 
-# Itens que nao esta funcionando atualmente nos testes visuais
+# Itens que nao funcionam nos testes
 
 (Pode ser que existam erros adicionais)
 
