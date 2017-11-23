@@ -14,7 +14,7 @@ This document describes the visual tests for publish package. It uses some appli
 |Click in another village| Another report will be shown in a pop-up with a photo and some text.|
 |Click in the Map| The pop-up will be closed.|
 |Click in Download| Data will be downloaded in a zip format.|
-|Open the zip file into a GIS| The same data of the application will be displayed.|
+|Unzip the file and open it into a GIS| The same data of villages will be displayed.|
 
 ## Brazil Application
 
