@@ -9,6 +9,10 @@ This document describes the visual tests for publish package. It uses some appli
 |Open application | An initial pop-up with the description of the application will be shown.|
 |Press Ok| Arapiuns application will be shown with two Layers: Trajectory and Villages. The Trajectory will be selected and a moving arrow is shown in the screen along the Trajectory's line. Villages are shown as houses or trees.|
 |Click in Villages| Legend with two symbols will be shown for the villages.|
+|Click in a village| A report will be shown in a pop-up with a photo and some text.|
+|Click in Close| The pop-up will be closed.|
+|Click in another village| Another report will be shown in a pop-up with a photo and some text.|
+|Click in the Map| The pop-up will be closed.|
 |Click in Download| Data will be downloaded in a zip format.|
 |Open the zip file into a GIS| The same data of the application will be displayed.|
 
@@ -33,6 +37,8 @@ This document describes the visual tests for publish package. It uses some appli
 |Open application| An initial pop-up with the description of the application will be shown.|
 |Press Ok | Caragua application will be shown. There are five Layers, grouped into three items: Border, Occupational Classes, and Social Classes. Three Layers are selected: Regions, Occupational Classes 2010, and Social Classes 2025.
 |Click in the checkbox of Regions| The Regions will be displayed and the checkbox of Limit will be unchecked.|
+|Click in a region| A pop-up will be shown with the report of a region.|
+|Click in Close| The pop-up will be closed.|
 
 ## Vegetation Application
 
