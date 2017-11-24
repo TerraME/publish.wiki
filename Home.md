@@ -2,11 +2,26 @@
 
 This document describes the visual tests for publish package. It uses some applications available within the package, therefore create them before executing the tests.
 
+Create the projects of publish package by running:
+
+```
+terrame -package publish -projects
+```
+
+For each application below, create them in a local directory by running:
+
+```
+terrame -package publish -example arapiuns
+terrame -package publish -example brazil
+terrame -package publish -example caragua
+terrame -package publish -example vegetation
+terrame -package publish -example wms
+```
+
 ## Arapiuns Application
 
 | Test procedure | Expected results |
 | --------|---------|
-|Run `terrame -package publish -example arapiuns`| The application must be successfully created.|
 |Open application | An initial pop-up with the description of the application will be shown.|
 |Press Ok| Arapiuns application will be shown with two Layers: Trajectory and Villages. The Trajectory will be selected and a moving arrow is shown in the screen along the Trajectory's line. Villages are shown as houses or trees.|
 |Click in Villages| Legend with two symbols will be shown for the villages.|
@@ -63,18 +78,21 @@ This document describes the visual tests for publish package. It uses some appli
 
 (Pode ser que existam erros adicionais)
 
-## Firefox
+## Firefox (Mac e Linux)
 
 - Não é possível desmarcar um layer. Toda vez que o checkbox recebe um clique, funciona como se o usuario estivesse clicado no nome do layer.
 
-## Google Chrome
+## Firefox (Linux)
+- Os biomas estao sendo mostrados usando apenas uma cor, e nao coloridos no mapa como esta na legenda.
+
+## Google Chrome (Mac)
 
 - Não mostra os mapas, mostra apenas as caixas laterais, e funcionam de forma correta.
 
-## Safari
+## Safari (Mac)
 
 - O checkbox dos Layers é muito grande, e por isto tem sobreposição tanto com a caixa ao redor do layer quanto com o nome dos layers.
 A aplicação Brazil não mostra o mapa no Chrome.
-- Os biomas estao sendo mostrados usando apenas uma cor, e nao coloridos como esta na legenda.
-- O clique do mouse não funciona sobre os biomas (nao abre janela pop-up com a descricao deles).
+- Os biomas estao sendo mostrados usando apenas uma cor, e nao coloridos no mapa como esta na legenda.
+- O clique do mouse no mapa não funciona sobre os biomas (nao abre janela pop-up com a descricao deles).
 
