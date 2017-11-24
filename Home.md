@@ -6,6 +6,7 @@ This document describes the visual tests for publish package. It uses some appli
 
 | Test procedure | Expected results |
 | --------|---------|
+|Run `terrame -package publish -example arapiuns`| The application must be successfully created.|
 |Open application | An initial pop-up with the description of the application will be shown.|
 |Press Ok| Arapiuns application will be shown with two Layers: Trajectory and Villages. The Trajectory will be selected and a moving arrow is shown in the screen along the Trajectory's line. Villages are shown as houses or trees.|
 |Click in Villages| Legend with two symbols will be shown for the villages.|
