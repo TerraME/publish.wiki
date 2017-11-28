@@ -96,3 +96,11 @@ A aplicação Brazil não mostra o mapa no Chrome.
 - Os biomas estao sendo mostrados usando apenas uma cor, e nao coloridos no mapa como esta na legenda.
 - O clique do mouse no mapa não funciona sobre os biomas (nao abre janela pop-up com a descricao deles).
 
+# Testes visuais adicionais relativos ao item xiv
+
+- No play ativado, os botões de layers devem ficar todos desabilitados. Habilitar eles novamente no final do play.
+- A seta acima do último tempo deve ficar em cima do último tempo no final do play. Esta havendo um pequeno deslocamento, e nunca mais a seta volta a ficar completamente em cima do play.
+- Botão do play deve ter a ponta alinhada com a barra do tempo. Esta ficando um pouco abaixo.
+- O eixo da barra de tempo deve crescer conforme o tempo disponível.
+- Tem horas que o dado fica piscando durante o play. Testar desenhar o novo tempo primeiro e apagar o tempo antigo depois, ao invés de apagar primeiro e desenhar depois.
+- Os dados raster fia WMS não foram verificados nos testes, o que precisa funcionar na aplicação final.
