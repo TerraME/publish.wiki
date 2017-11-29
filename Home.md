@@ -80,27 +80,27 @@ terrame -package publish -example wms
 
 ## Firefox (Mac e Linux)
 
-- Não é possível desmarcar um layer. Toda vez que o checkbox recebe um clique, funciona como se o usuario estivesse clicado no nome do layer.
+1. Não é possível desmarcar um layer. Toda vez que o checkbox recebe um clique, funciona como se o usuario estivesse clicado no nome do layer.
 
 ## Firefox (Linux)
-- Os biomas estao sendo mostrados usando apenas uma cor, e nao coloridos no mapa como esta na legenda.
+2. Os biomas estao sendo mostrados usando apenas uma cor, e nao coloridos no mapa como esta na legenda.
 
 ## Google Chrome (Mac)
 
-- Não mostra os mapas, mostra apenas as caixas laterais, e funcionam de forma correta.
+3. Não mostra os mapas, mostra apenas as caixas laterais, e funcionam de forma correta.
 
 ## Safari (Mac)
 
-- O checkbox dos Layers é muito grande, e por isto tem sobreposição tanto com a caixa ao redor do layer quanto com o nome dos layers.
+4. O checkbox dos Layers é muito grande, e por isto tem sobreposição tanto com a caixa ao redor do layer quanto com o nome dos layers.
 A aplicação Brazil não mostra o mapa no Chrome.
-- Os biomas estao sendo mostrados usando apenas uma cor, e nao coloridos no mapa como esta na legenda.
-- O clique do mouse no mapa não funciona sobre os biomas (nao abre janela pop-up com a descricao deles).
+5. Os biomas estao sendo mostrados usando apenas uma cor, e nao coloridos no mapa como esta na legenda.
+6. O clique do mouse no mapa não funciona sobre os biomas (nao abre janela pop-up com a descricao deles).
 
 # Testes visuais adicionais relativos ao item xiv
 
-- No play ativado, os botões de layers devem ficar todos desabilitados. Habilitar eles novamente no final do play.
-- A seta acima do último tempo deve ficar em cima do último tempo no final do play. Esta havendo um pequeno deslocamento, e nunca mais a seta volta a ficar completamente em cima do play.
-- Botão do play deve ter a ponta alinhada com a barra do tempo. Esta ficando um pouco abaixo.
-- O eixo da barra de tempo deve crescer conforme o tempo disponível.
-- Tem horas que o dado fica piscando durante o play. Testar desenhar o novo tempo primeiro e apagar o tempo antigo depois, ao invés de apagar primeiro e desenhar depois.
-- Os dados raster fia WMS não foram verificados nos testes, o que precisa funcionar na aplicação final.
+7. No play ativado, os botões de layers devem ficar todos desabilitados. Habilitar eles novamente no final do play.
+8. A seta acima do último tempo deve ficar em cima do último tempo no final do play. Esta havendo um pequeno deslocamento, e nunca mais a seta volta a ficar completamente em cima do play.
+9. Botão do play deve ter a ponta alinhada com a barra do tempo. Esta ficando um pouco abaixo.
+10. O eixo da barra de tempo deve crescer conforme o tempo disponível.
+11. Tem horas que o dado fica piscando durante o play. Testar desenhar o novo tempo primeiro e apagar o tempo antigo depois, ao invés de apagar primeiro e desenhar depois.
+12. Os dados raster fia WMS não foram verificados nos testes, o que precisa funcionar na aplicação final.
