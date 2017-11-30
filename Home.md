@@ -92,8 +92,8 @@ terrame -package publish -example wms
 ## Safari (Mac)
 
 4. O checkbox dos Layers é muito grande, e por isto tem sobreposição tanto com a caixa ao redor do layer quanto com o nome dos layers.
-5. Os biomas estao sendo mostrados usando apenas uma cor, e nao coloridos no mapa como esta na legenda.
-6. O clique do mouse no mapa não funciona sobre os biomas (nao abre janela pop-up com a descricao deles).
+5. ~~Os biomas estao sendo mostrados usando apenas uma cor, e nao coloridos no mapa como esta na legenda.~~
+6. ~~O clique do mouse no mapa não funciona sobre os biomas (nao abre janela pop-up com a descricao deles).~~
 
 # Testes visuais adicionais relativos ao item xiv
 
